@@ -1,0 +1,12 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="110" cy="110" r="101" fill="#F5F0E8" stroke="#151515" stroke-width="2"/>
+<circle cx="110" cy="110" r="82" stroke="#D6B16D" stroke-width="1" stroke-dasharray="4 8"/>
+<path d="M64 100C74 63 101 73 110 105C120 73 147 63 156 100C145 116 128 122 112 111C96 122 75 116 64 100Z" stroke="#111" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M82 96C94 88 103 91 110 105C96 104 89 102 82 96Z" fill="#111"/>
+<path d="M138 96C126 88 117 91 110 105C124 104 131 102 138 96Z" fill="#111"/>
+<path d="M110 108C102 124 92 139 78 150" stroke="#111" stroke-width="3"/>
+<path d="M110 108C118 124 128 139 142 150" stroke="#111" stroke-width="3"/>
+<path d="M110 108C107 131 107 149 110 165C113 149 113 131 110 108Z" fill="#111"/>
+<text x="110" y="42" text-anchor="middle" font-family="Georgia" font-size="17" letter-spacing="4" fill="#111">YICEIA</text>
+<text x="110" y="188" text-anchor="middle" font-family="Georgia" font-size="13" letter-spacing="4" fill="#111">LIBERTAD MOLINA</text>
+</svg>
